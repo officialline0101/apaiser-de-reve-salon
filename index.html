@@ -965,16 +965,43 @@
                 <span class="highlight-text">◆光脱毛◆</span>
             </div>
             <div class="symptoms">
-                <button type="button" onclick="selectSymptom(this, 'treatment24')"
-                    data-price="35000">ひげ脱毛【6回コース】<br>35,000円</button>
-                <button type="button" onclick="selectSymptom(this, 'treatment25')"
-                    data-price="148000">全身脱毛(顔なし・VIOなし・うなじあり)<br>【6回コース】148,000円</button>
-                <button type="button" onclick="selectSymptom(this, 'treatment26')"
-                    data-price="188000">全身脱毛(顔なし・VIOなし・うなじあり)<br>【8回コース】188,000円</button>
-                <button type="button" onclick="selectSymptom(this, 'treatment30')"
-                    data-price="200000">全身脱毛(顔あり・VIOなし・うなじあり)<br>【6回コース】シミ取り付き<br>200,000円</button>
-                <button type="button" onclick="selectSymptom(this, 'treatment31')"
-                    data-price="250000">全身脱毛(顔あり・VIOなし・うなじあり)<br>【8回コース】シミ取り付き<br>250,000円</button>
+                <!-- ① レディース全身脱毛(顔・VIO込み) -->
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="22000">レディース全身脱毛(顔・VIO込み)<br>【1回】22,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="120000">レディース全身脱毛(顔・VIO込み)<br>【6回】120,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="228000">レディース全身脱毛(顔・VIO込み)<br>【12回】228,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="330000">レディース全身脱毛(顔・VIO込み)<br>【18回】330,000円</button>
+                <!-- ② レディースVIO脱毛 -->
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="8800">レディースVIO脱毛<br>【1回】8,800円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="88000">レディースVIO脱毛<br>【12回】88,000円</button>
+                <!-- ③ ひげ脱毛 -->
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="9800">ひげ脱毛<br>【1回】9,800円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="55000">ひげ脱毛<br>【6回】55,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="88000">ひげ脱毛<br>【10回】88,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="128000">ひげ脱毛<br>【15回】128,000円</button>
+                <!-- ④ メンズ全身脱毛(顔・VIO込み) -->
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="33000">メンズ全身脱毛(顔・VIO込み)<br>【1回】33,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="178000">メンズ全身脱毛(顔・VIO込み)<br>【6回】178,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="330000">メンズ全身脱毛(顔・VIO込み)<br>【12回】330,000円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari90')"
+                    data-price="470000">メンズ全身脱毛(顔・VIO込み)<br>【18回】470,000円</button>
+                <!-- ⑤ メンズVIO脱毛 -->
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="12800">メンズVIO脱毛<br>【1回】12,800円</button>
+                <button type="button" onclick="selectSymptom(this, 'hikari30')"
+                    data-price="128000">メンズVIO脱毛<br>【12回】128,000円</button>
             </div>
         </div>
 
@@ -1099,11 +1126,22 @@
             '欲張りオーダーメイド22,000円': 120,
             'ピンポイント集中ケア【10回コース】110,000円→100,000円': 90,
             '欲張りオーダーメイド【10回コース】220,000円→200,000円': 120,
-            'ひげ脱毛【6回コース】35,000円': 60,
-            '全身脱毛(顔なし・VIOなし・うなじあり)【6回コース】148,000円': 120,
-            '全身脱毛(顔なし・VIOなし・うなじあり)【8回コース】188,000円': 120,
-            '全身脱毛(顔あり・VIOなし・うなじあり)【6回コース】シミ取り付き200,000円': 150,
-            '全身脱毛(顔あり・VIOなし・うなじあり)【8回コース】シミ取り付き250,000円': 150,
+            'レディース全身脱毛(顔・VIO込み)【1回】22,000円': 120,
+            'レディース全身脱毛(顔・VIO込み)【6回】120,000円': 120,
+            'レディース全身脱毛(顔・VIO込み)【12回】228,000円': 120,
+            'レディース全身脱毛(顔・VIO込み)【18回】330,000円': 120,
+            'レディースVIO脱毛【1回】8,800円': 60,
+            'レディースVIO脱毛【12回】88,000円': 60,
+            'ひげ脱毛【1回】9,800円': 60,
+            'ひげ脱毛【6回】55,000円': 60,
+            'ひげ脱毛【10回】88,000円': 60,
+            'ひげ脱毛【15回】128,000円': 60,
+            'メンズ全身脱毛(顔・VIO込み)【1回】33,000円': 120,
+            'メンズ全身脱毛(顔・VIO込み)【6回】178,000円': 120,
+            'メンズ全身脱毛(顔・VIO込み)【12回】330,000円': 120,
+            'メンズ全身脱毛(顔・VIO込み)【18回】470,000円': 120,
+            'メンズVIO脱毛【1回】12,800円': 60,
+            'メンズVIO脱毛【12回】128,000円': 60,
             '【究極肌再生】エキスパート水光プレムアム4,500円': 90
         };
 
@@ -1348,16 +1386,10 @@
                 treatmentText.innerHTML = `<img src="https://www.dropbox.com/scl/fi/41i6mdah8ijs2vr34yr53/.jpg?rlkey=zxurdak9fy1oqvly6erjo38l1&st=mt9m6nvc&raw=1" style="width: 100%; border-radius: 4px; margin-bottom: 10px;"><div style="text-align: left;">1番のお悩みに特化したケアになります。<br>シミ・リフトアップ効果・ニキビケア等に効果的です✨</div>`;
             } else if (treatmentId === 'treatment23' || treatmentId === 'treatment29') {
                 treatmentText.innerHTML = `<img src="https://www.dropbox.com/scl/fi/drr89w0qorjo2o00kp60i/.jpg?rlkey=95dwyicwmdc8zintdq39dbno3&st=hby1nqi4&raw=1" style="width: 100%; border-radius: 4px; margin-bottom: 10px;"><div style="text-align: left;">複数のお悩みを一度に解決できるケアになります。<br>シミ・シワ・毛穴・たるみ・ニキビ・ムダ毛処理、全てのケアが可能です✨</div>`;
-            } else if (treatmentId === 'treatment24') {
-                treatmentText.innerHTML = `<img src="https://www.dropbox.com/scl/fi/cdjyj85o5dzbfm83zr56m/.jpg?rlkey=kd1tu3dto7jno34cl7ts4cult&st=2hmwtauz&raw=1" style="width: 100%; border-radius: 4px; margin-bottom: 10px;">`;
-            } else if (treatmentId === 'treatment25') {
-                treatmentText.innerHTML = '';
-            } else if (treatmentId === 'treatment26') {
-                treatmentText.innerHTML = '';
-            } else if (treatmentId === 'treatment30') {
-                treatmentText.innerHTML = '';
-            } else if (treatmentId === 'treatment31') {
-                treatmentText.innerHTML = '';
+            } else if (treatmentId === 'hikari90') {
+                treatmentText.innerHTML = `<div style="text-align: left;">所要時間：90分<br>出来る限りご自身で毛の処理をしてきてください。<br>施術の前日に処理していただくようにお願いします。</div>`;
+            } else if (treatmentId === 'hikari30') {
+                treatmentText.innerHTML = `<div style="text-align: left;">所要時間：30分<br>出来る限りご自身で毛の処理をしてきてください。<br>施術の前日に処理していただくようにお願いします。</div>`;
             } else if (treatmentId === 'treatment27') {
                 treatmentText.innerHTML = `<div style="text-align: left;">「パチパチ弾ける炭酸×ヒト幹細胞」<br>眠った肌細胞を呼び覚まし、<br>「極上の水光パック」で圧倒的なツヤと潤いを叩き込む<br><br><strong>こんな方におすすめ</strong><br>ハリ・小皺ケア・引き締め・うる艶肌</div>`;
             } else {
